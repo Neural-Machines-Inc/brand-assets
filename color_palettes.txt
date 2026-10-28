@@ -1,4 +1,4 @@
 - black
 - white
-- coloured font: #06b6d4
-- background: #0E2E36
+- brand-color: #B700FA
+- background: #120A1A
