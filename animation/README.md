@@ -41,7 +41,9 @@ Les deux variantes suivent la même séquence et le même tempo. La variante som
 
 ### Source du lockup sombre
 
-Le lockup sombre de la variante `black-on-white/` est le lockup officiel `lockups/lockup.svg` du dépôt. Ses tracés sont repris tels quels dans le HTML : ni recoloration, ni déformation. Ils sont seulement centrés dans le cadre par une translation de 11 px horizontalement et de 19,5 px verticalement, sans mise à l'échelle. Les couleurs de l'animation (fond blanc, traits `#1E1E1E`) suivent cette version officielle.
+Le lockup sombre de la variante `black-on-white/` est le lockup officiel `lockups/lockup.svg` du dépôt. Ses tracés sont repris tels quels dans le HTML, sans recoloration ni déformation. Le lockup final est affiché à sa taille native, avec seulement une translation de 11 px horizontalement et de 19,5 px verticalement pour le centrage.
+
+Toute la construction, dès la première image, est alignée sur cette géométrie sombre : les nœuds (cercles creux et pleins), les traits et leur révélation suivent les positions réelles du pictogramme officiel. La géométrie de départ de la variante claire étant très légèrement plus grande (environ 1,2 %), la construction est mise à l'échelle uniformément (facteur 0,9885) pour coïncider avec le lockup sombre. Les couleurs (fond blanc, traits `#1E1E1E`) suivent cette version officielle.
 
 Les exports animés ont été produits à partir des HTML à 30 images par seconde. Le dernier cadre de chaque variante correspond au lockup officiel. Pour les fichiers de référence du logo et du lockup, voir les dossiers `logos/` et `lockups/`.
 
